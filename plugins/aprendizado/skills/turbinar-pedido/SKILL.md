@@ -29,6 +29,7 @@ descobrir sozinho.
 |---|---|
 | Jogo, 3D, cena em tempo real | `glossario/jogo-3d.md` |
 | Vídeo, edição, animação, som | `glossario/video.md` |
+| Tela de site ou app, live, OBS, apresentação | `glossario/tela.md` |
 
 Leia só o da área. O "Histórico do Felipe", no fim de cada arquivo, vale mais do que a tabela: não
 sugira de novo o que ele rejeitou, a não ser que o caso seja outro.
